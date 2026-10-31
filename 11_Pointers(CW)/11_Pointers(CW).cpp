@@ -2,6 +2,8 @@
 #include <iostream>
 using namespace std;
 
+// Завдання 1
+
 int* FindMin(int* a, int* b, int* c)
 {
 	if (*a <= *b && *a <= *c)
