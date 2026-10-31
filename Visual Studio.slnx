@@ -16,4 +16,7 @@
   <Project Path="07_Function(HW)/07_Function(HW).vcxproj" Id="7edc786c-6d83-4dc1-8b91-6e54144b1389" />
   <Project Path="08_Templates(CW)/08_Templates(CW).vcxproj" Id="b89fd4a1-14fb-43c2-b31e-6c9e4b568d1a" />
   <Project Path="08_Templates(HW)/08_Templates(HW).vcxproj" Id="0053fb95-35cf-4c98-a80d-a39af82965ec" />
+  <Project Path="09_SortMethods/09_SortMethods.vcxproj" Id="404021e3-c23d-4f8b-9133-af71b3f9a1e6" />
+  <Project Path="10_Recursion/10_Recursion.vcxproj" Id="fbcf7a07-7168-4f18-875f-080260a13e58" />
+  <Project Path="11_Pointers(CW)/11_Pointers(CW).vcxproj" Id="0fa387cc-7ed6-4059-aae2-0f1deee70fca" />
 </Solution>
