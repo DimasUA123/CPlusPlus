@@ -64,6 +64,7 @@ void ChoiceFunc(int arr[], int size, int x = 1)
 		ShowArray(arr, size);
 		break;
 	default:
+		cout << "Enter correct operation";
 		break;
 	}
 }
