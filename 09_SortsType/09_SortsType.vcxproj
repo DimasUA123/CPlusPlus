@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{fbcf7a07-7168-4f18-875f-080260a13e58}</ProjectGuid>
-    <RootNamespace>My10Recursion</RootNamespace>
+    <ProjectGuid>{b3819eff-b52e-4e73-a239-f6f188b10462}</ProjectGuid>
+    <RootNamespace>My09SortsType</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -139,7 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="10_Recursion.cpp" />
+    <ClCompile Include="09_SortsType.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

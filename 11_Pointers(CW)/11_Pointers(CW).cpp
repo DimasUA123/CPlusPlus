@@ -4,7 +4,7 @@ using namespace std;
 
 // Завдання 1
 
-int* FindMin(int* a, int* b, int* c)
+/*int* FindMin(int* a, int* b, int* c)
 {
 	if (*a <= *b && *a <= *c)
 		return a;
@@ -24,7 +24,7 @@ int main()
     cout << "Multi = " << multi << endl;
     cout << "Average = " << avg << endl;
 	cout << "Min = " << *Min << endl;
-}
+}*/
 
 // Завдання 2
 
@@ -64,3 +64,11 @@ int main()
 	cout << "Reverse arr : ";
 	ShowArrayRev(arr, size);
 }*/
+
+int main()
+{
+	for (int i = 0; i < 255; i++)
+	{
+		cout << "[" << i << "] - " << (char)i << endl;
+	}
+}
