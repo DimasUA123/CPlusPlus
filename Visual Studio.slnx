@@ -20,5 +20,6 @@
   <Project Path="09_SortsType/09_SortsType.vcxproj" Id="b3819eff-b52e-4e73-a239-f6f188b10462" />
   <Project Path="10_Recursion(HW)/10_Recursion.vcxproj" Id="fbcf7a07-7168-4f18-875f-080260a13e58" />
   <Project Path="11_Pointers(CW)/11_Pointers(CW).vcxproj" Id="0fa387cc-7ed6-4059-aae2-0f1deee70fca" />
+  <Project Path="11_Pointers(HW)/11_Pointers(HW).vcxproj" Id="f45da815-c956-4b95-8d69-66bc0938f6d9" />
   <Project Path="20_OOP(CW)/20_OOP(CW).vcxproj" Id="ce7cfd57-d550-4157-9fa2-ef3fab2c0ef9" />
 </Solution>
