@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="12_DynamicMemory.cpp">
+    <ClCompile Include="12_DynamicMemory%28HW%29.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

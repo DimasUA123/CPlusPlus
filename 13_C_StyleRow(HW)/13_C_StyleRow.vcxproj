@@ -24,6 +24,7 @@
     <ProjectGuid>{790f8e44-7db8-4f2f-98f7-404bac4ec5c3}</ProjectGuid>
     <RootNamespace>My13CStyleRow</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>13_C_StyleRow(HW)</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -139,7 +140,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="13_C_StyleRow.cpp" />
+    <ClCompile Include="13_C_StyleRow%28HW%29.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

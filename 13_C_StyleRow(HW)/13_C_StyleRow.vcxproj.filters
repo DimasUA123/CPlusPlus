@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="13_C_StyleRow.cpp">
+    <ClCompile Include="13_C_StyleRow%28HW%29.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
