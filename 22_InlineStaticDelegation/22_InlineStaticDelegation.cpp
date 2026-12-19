@@ -64,5 +64,7 @@ int main()
 
     Abonent a5("Tania", "+380981684354", "+380679845313", "Recent abonent");
     a5.Print();
+
+    cout << "Count of Abonents = " << Abonent::getCount();
     
 }
