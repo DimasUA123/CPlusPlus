@@ -27,7 +27,8 @@
   <Project Path="14_TwoDynamArray(Class)/14_TwoDynamArray(Class).vcxproj" Id="30a4f2f7-861d-4262-8542-187012f5a2bd" />
   <Project Path="14_TwoDynamArray(CW)/14_TwoDynamArray(CW).vcxproj" Id="e2278ca9-a863-4be8-a3e5-7d4dd959b4d4" />
   <Project Path="14_TwoDynamArray(HW)/14_TwoDynamArray(HW).vcxproj" Id="24f61d36-dcac-4173-a0f8-1f17fa2766df" />
-  <Project Path="15_Struct(CW)/15_Struct(HW).vcxproj" Id="d10934d0-9b69-4f78-b084-8038639feb70" />
+  <Project Path="15_Struct(CW)/15_Struct(CW).vcxproj" Id="f8a3f260-becc-404e-9739-181a5d3c80b9" />
+  <Project Path="15_Struct(HW)/15_Struct(HW).vcxproj" Id="af6b5949-c36c-4eb3-9acb-61aa7aca8b90" />
   <Project Path="20_OOP(CW)/20_OOP(CW).vcxproj" Id="ce7cfd57-d550-4157-9fa2-ef3fab2c0ef9" />
   <Project Path="21_Constructors(HW)/21_Constructors(HW).vcxproj" Id="572a0de4-57ee-457a-99da-74368423aab1" />
   <Project Path="22_InlineStaticDelegation/22_InlineStaticDelegation.vcxproj" Id="6e1fa6d5-c277-4585-8842-a96396e94d58" />
