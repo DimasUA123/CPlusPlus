@@ -32,7 +32,6 @@ void SearchByAuthor(Book books[], int size, char author[])
         }
     }
 }
-
 void SearchByName(Book books[], int size, char name[])
 {
     for (int i = 0; i < size; i++)
@@ -63,16 +62,20 @@ void SearchByGenre(Book books[], int size, char genre[])
         }
     }
 }
-
 void ChangePrice(Book books[], int size, int id)
 {
     for (int i = 0; i < size; i++)
     {
         if (books[i].id == id) {
             ShowInfo(books[i]);
-            cout << "New price : "; cin >> books[i].price;
+            cout << "New price : "; 
+            cin >> books[i].price;
+            cout << "\n\n\nPrice changed!" << endl;
+            ShowInfo(books[i]);
+            return;
         }
     }
+    cout << "\n\nBook with ID " << id << " not found!" << endl;
 }
 
 
