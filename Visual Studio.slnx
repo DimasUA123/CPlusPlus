@@ -3,33 +3,35 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="01_HW/01_HW.vcxproj" Id="a096017a-eedc-4a93-92da-e614c9ba4ea3" />
-  <Project Path="01_Intro/01_Intro.vcxproj" Id="a57a8888-2035-4601-9963-c0d3cabc4dd8" />
-  <Project Path="02_HW(additional)/02_HW(additional).vcxproj" Id="1c495f38-e7a1-4bee-927a-ab1121bf0a3e" />
-  <Project Path="02_LogicOperators/02_LogicOperators.vcxproj" Id="4e0053cc-468a-4100-ab8c-64f58f312dbb" />
-  <Project Path="03_Cycles(HW + additional)/03_Cycles(HW).vcxproj" Id="9d3a73d1-ce9c-4391-8f3b-f65dcf2d5d40" />
-  <Project Path="03_EnumCycles/03_EnumCycles.vcxproj" Id="1f4c4fb4-0395-4ad7-9281-a85c488ea1cb" />
-  <Project Path="04_IncludeCycles(CW)/04_IncludeCycles.vcxproj" Id="17577e0a-371c-4593-b72b-f168deed21b3" />
-  <Project Path="05_Array(HW)/05_Array.vcxproj" Id="521aeddb-7d23-4a2e-b36e-73f51a46b1ea" />
-  <Project Path="06_RandomTwoDemensionArray(CW)/06_RandomTwoDemensionArray(CW).vcxproj" Id="72fc9c81-5a73-45e0-ae0f-03de1990011f" />
-  <Project Path="06_RandomTwoDemensionArray/06_RandomTwoDemensionArray.vcxproj" Id="a15b9888-e2fb-496d-8574-ade8548b29eb" />
-  <Project Path="07_Function(HW)/07_Function(HW).vcxproj" Id="7edc786c-6d83-4dc1-8b91-6e54144b1389" />
-  <Project Path="08_Templates(CW)/08_Templates(CW).vcxproj" Id="b89fd4a1-14fb-43c2-b31e-6c9e4b568d1a" />
-  <Project Path="08_Templates(HW)/08_Templates(HW).vcxproj" Id="0053fb95-35cf-4c98-a80d-a39af82965ec" />
-  <Project Path="09_SortMethods(HW)/09_SortMethods.vcxproj" Id="404021e3-c23d-4f8b-9133-af71b3f9a1e6" />
-  <Project Path="09_SortsType/09_SortsType.vcxproj" Id="b3819eff-b52e-4e73-a239-f6f188b10462" />
-  <Project Path="10_Recursion(HW)/10_Recursion.vcxproj" Id="fbcf7a07-7168-4f18-875f-080260a13e58" />
-  <Project Path="11_Pointers(CW)/11_Pointers(CW).vcxproj" Id="0fa387cc-7ed6-4059-aae2-0f1deee70fca" />
-  <Project Path="11_Pointers(HW)/11_Pointers(HW).vcxproj" Id="f45da815-c956-4b95-8d69-66bc0938f6d9" />
-  <Project Path="12_DynamicMemory(HW)/12_DynamicMemory.vcxproj" Id="b282ad5b-8a30-4b68-b0c3-2cf176501687" />
-  <Project Path="12_Links(Class)/12_Links(Class).vcxproj" Id="efa0aef2-133f-4bd8-a710-cda4942684e6" />
-  <Project Path="13_C_StyleRow(HW)/13_C_StyleRow.vcxproj" Id="790f8e44-7db8-4f2f-98f7-404bac4ec5c3" />
-  <Project Path="14_TwoDynamArray(Class)/14_TwoDynamArray(Class).vcxproj" Id="30a4f2f7-861d-4262-8542-187012f5a2bd" />
-  <Project Path="14_TwoDynamArray(CW)/14_TwoDynamArray(CW).vcxproj" Id="e2278ca9-a863-4be8-a3e5-7d4dd959b4d4" />
-  <Project Path="14_TwoDynamArray(HW)/14_TwoDynamArray(HW).vcxproj" Id="24f61d36-dcac-4173-a0f8-1f17fa2766df" />
-  <Project Path="15_Struct(CW)/15_Struct(CW).vcxproj" Id="f8a3f260-becc-404e-9739-181a5d3c80b9" />
-  <Project Path="15_Struct(HW)/15_Struct(HW).vcxproj" Id="af6b5949-c36c-4eb3-9acb-61aa7aca8b90" />
-  <Project Path="20_OOP(CW)/20_OOP(CW).vcxproj" Id="ce7cfd57-d550-4157-9fa2-ef3fab2c0ef9" />
-  <Project Path="21_Constructors(HW)/21_Constructors(HW).vcxproj" Id="572a0de4-57ee-457a-99da-74368423aab1" />
-  <Project Path="22_InlineStaticDelegation/22_InlineStaticDelegation.vcxproj" Id="6e1fa6d5-c277-4585-8842-a96396e94d58" />
+  <Project Path="17_StructSaveToFile(Class)/17_StructSaveToFile(Class).vcxproj" Id="47114f9c-a6ed-4689-81c9-581e107244bf" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/01_HW/01_HW.vcxproj" Id="a096017a-eedc-4a93-92da-e614c9ba4ea3" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/01_Intro/01_Intro.vcxproj" Id="a57a8888-2035-4601-9963-c0d3cabc4dd8" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/02_HW(additional)/02_HW(additional).vcxproj" Id="1c495f38-e7a1-4bee-927a-ab1121bf0a3e" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/02_LogicOperators/02_LogicOperators.vcxproj" Id="4e0053cc-468a-4100-ab8c-64f58f312dbb" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/03_Cycles(HW + additional)/03_Cycles(HW).vcxproj" Id="9d3a73d1-ce9c-4391-8f3b-f65dcf2d5d40" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/03_EnumCycles/03_EnumCycles.vcxproj" Id="1f4c4fb4-0395-4ad7-9281-a85c488ea1cb" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/04_IncludeCycles(CW)/04_IncludeCycles.vcxproj" Id="17577e0a-371c-4593-b72b-f168deed21b3" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/05_Array(HW)/05_Array.vcxproj" Id="521aeddb-7d23-4a2e-b36e-73f51a46b1ea" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/06_RandomTwoDemensionArray(CW)/06_RandomTwoDemensionArray(CW).vcxproj" Id="72fc9c81-5a73-45e0-ae0f-03de1990011f" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/06_RandomTwoDemensionArray/06_RandomTwoDemensionArray.vcxproj" Id="a15b9888-e2fb-496d-8574-ade8548b29eb" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/07_Function(HW)/07_Function(HW).vcxproj" Id="7edc786c-6d83-4dc1-8b91-6e54144b1389" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/08_Templates(CW)/08_Templates(CW).vcxproj" Id="b89fd4a1-14fb-43c2-b31e-6c9e4b568d1a" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/08_Templates(HW)/08_Templates(HW).vcxproj" Id="0053fb95-35cf-4c98-a80d-a39af82965ec" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/09_SortMethods(HW)/09_SortMethods.vcxproj" Id="404021e3-c23d-4f8b-9133-af71b3f9a1e6" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/09_SortsType/09_SortsType.vcxproj" Id="b3819eff-b52e-4e73-a239-f6f188b10462" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/10_Recursion(HW)/10_Recursion.vcxproj" Id="fbcf7a07-7168-4f18-875f-080260a13e58" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/11_Pointers(CW)/11_Pointers(CW).vcxproj" Id="0fa387cc-7ed6-4059-aae2-0f1deee70fca" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/11_Pointers(HW)/11_Pointers(HW).vcxproj" Id="f45da815-c956-4b95-8d69-66bc0938f6d9" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/12_DynamicMemory(HW)/12_DynamicMemory.vcxproj" Id="b282ad5b-8a30-4b68-b0c3-2cf176501687" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/12_Links(Class)/12_Links(Class).vcxproj" Id="efa0aef2-133f-4bd8-a710-cda4942684e6" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/13_C_StyleRow(HW)/13_C_StyleRow.vcxproj" Id="790f8e44-7db8-4f2f-98f7-404bac4ec5c3" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/14_TwoDynamArray(Class)/14_TwoDynamArray(Class).vcxproj" Id="30a4f2f7-861d-4262-8542-187012f5a2bd" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/14_TwoDynamArray(CW)/14_TwoDynamArray(CW).vcxproj" Id="e2278ca9-a863-4be8-a3e5-7d4dd959b4d4" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/14_TwoDynamArray(HW)/14_TwoDynamArray(HW).vcxproj" Id="24f61d36-dcac-4173-a0f8-1f17fa2766df" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/15_Struct(CW)/15_Struct(CW).vcxproj" Id="f8a3f260-becc-404e-9739-181a5d3c80b9" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/15_Struct(HW)/15_Struct(HW).vcxproj" Id="af6b5949-c36c-4eb3-9acb-61aa7aca8b90" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/16_WorkWithFiles(Class)/16_WorkWithFiles(Class).vcxproj" Id="15038b36-d13a-4642-be59-578819ea0e19" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/20_OOP(CW)/20_OOP(CW).vcxproj" Id="ce7cfd57-d550-4157-9fa2-ef3fab2c0ef9" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/21_Constructors(HW)/21_Constructors(HW).vcxproj" Id="572a0de4-57ee-457a-99da-74368423aab1" />
+  <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/22_InlineStaticDelegation/22_InlineStaticDelegation.vcxproj" Id="6e1fa6d5-c277-4585-8842-a96396e94d58" />
 </Solution>
