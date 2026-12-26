@@ -3,7 +3,9 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="16_WorkWithFiles(HW)/16_WorkWithFiles(HW).vcxproj" Id="b6d77203-23ff-48da-83c1-520d01b89da4" />
   <Project Path="17_StructSaveToFile(Class)/17_StructSaveToFile(Class).vcxproj" Id="47114f9c-a6ed-4689-81c9-581e107244bf" />
+  <Project Path="17_StructSaveToFile(HW)/17_StructSaveToFile(HW).vcxproj" Id="66ef7c0e-86f0-4bca-924c-9ffc963f8cba" />
   <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/01_HW/01_HW.vcxproj" Id="a096017a-eedc-4a93-92da-e614c9ba4ea3" />
   <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/01_Intro/01_Intro.vcxproj" Id="a57a8888-2035-4601-9963-c0d3cabc4dd8" />
   <Project Path="D:/ШАГ/Осінь_2026 C++, SQL/Visual Studio/02_HW(additional)/02_HW(additional).vcxproj" Id="1c495f38-e7a1-4bee-927a-ab1121bf0a3e" />
